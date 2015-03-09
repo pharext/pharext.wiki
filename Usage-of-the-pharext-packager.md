@@ -135,4 +135,3 @@ If this is a release build, you should get something similar to:
 	92CAC77E82A3E0F49EAAAE9A7E3B6D17881A0E5BC1393A3C682B0C61839D4129
 
 Please refer to the [releases page](https://github.com/m6w6/pharext/releases) for signature verification.
-
