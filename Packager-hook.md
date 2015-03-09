@@ -1,4 +1,6 @@
-If neither `--pecl` nor `--git` are explicitely given, `pharext` looks for a `pharext_install.php` in `--source`. This script will be exectuted by the Packager. It must return a callable with the following signature:
+If neither `--pecl` nor `--git` are explicitely given, `pharext` looks for a `pharext_install.php` in `--source`. 
+
+This script will be exectuted by the Packager. It must return a callable with the following signature:
 
 	function(pharext\Packager $pkg, $path) : function(pharext\Packager $pkg, $path);
 
