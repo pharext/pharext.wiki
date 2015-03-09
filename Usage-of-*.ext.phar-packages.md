@@ -63,3 +63,40 @@ In the example above, the switch `--enable-raphf` was added when the extension w
 
 More often, though, there will be options like `--with-libmemcached-dir` for specifying non-standard locations where needed libraries are installed.
 
+### Dependencies
+
+A pharext packaged extension might come loaded with its dependencies, which will be installed automatically prior installing the containing package.
+
+#### Example with pecl_http
+
+	$ ./pecl_http-2.4.0dev.ext.phar -i /etc/php/conf.d/pecl.ini -s
+
+Yields:
+
+	Installing propro-1.0.1.ext.phar ... 
+	Running phpize ... OK
+	Running configure ... OK
+	Running make ... OK
+	Running install ... OK
+	Running INI owner transfer ... OK
+	Running INI permission transfer ... OK
+	Running INI activation ... OK
+	Cleaning up /tmp/propro-1.0.1.ext.phar.54fdbc828e3ef ...
+	Installing raphf-1.0.5.ext.phar ... 
+	Running phpize ... OK
+	Running configure ... OK
+	Running make ... OK
+	Running install ... OK
+	Running INI owner transfer ... OK
+	Running INI permission transfer ... OK
+	Running INI activation ... OK
+	Cleaning up /tmp/raphf-1.0.5.ext.phar.54fdbc828e5e0 ...
+	Installing pecl_http-2.4.0dev.ext.phar ... 
+	Running phpize ... OK
+	Running configure ... OK
+	Running make ... OK
+	Running install ... OK
+	Running INI owner transfer ... OK
+	Running INI permission transfer ... OK
+	Running INI activation ... OK
+	Cleaning up /tmp/pecl_http-2.4.0dev.ext.phar.54fdbc828e1fb ...
