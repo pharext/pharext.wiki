@@ -1,8 +1,8 @@
-#pharext
+## pharext
 
 Distribute your PHP extensions as self-installing PHAR archives
 
-## Usage
+### Usage
 
 If you downloaded a *.ext.phar, just run it with PHP:
 
@@ -10,4 +10,4 @@ If you downloaded a *.ext.phar, just run it with PHP:
 
 See [Usage of *.ext.phar packages](Usage of *.ext.phar packages)
 
-## Usage for extension maintainers
+### Usage for extension maintainers
