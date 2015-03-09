@@ -24,4 +24,4 @@ The secondary callback is meant to create the file iterator of the source dir, b
 
 ## Installer hook
 
-Please see the "[Instraller hook](https://github.com/m6w6/pharext/wiki/Packager-hook)" document to learn how to add your own command line arguments to the extension PHAR.
+Please see the "[Installer hook](https://github.com/m6w6/pharext/wiki/Packager-hook)" document to learn how to add your own command line arguments to the extension PHAR.
