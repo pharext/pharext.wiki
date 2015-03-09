@@ -32,7 +32,7 @@ Use `-v` or `--verbose`, if you want to see more (diagnostic) output, like that 
 Use `-q` or `--quiet`, if you want to see practically no output, unless some error occurs.
 
 #### Prefix
-Use `-p´ or `--prefix`, if you want to choose the installation prefix of your PHP installation when is not in your `$PATH`, or you have multiple installations, e.g. `/opt/php7`.
+Use `-p` or `--prefix`, if you want to choose the installation prefix of your PHP installation when is not in your `$PATH`, or you have multiple installations, e.g. `/opt/php7`.
 
 An argument to this option is **required**.
 
