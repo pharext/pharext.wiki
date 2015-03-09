@@ -63,19 +63,19 @@ Use `-q` or `--quiet`, if you want to see practically no output, unless any erro
 
 #### Extension name
 
-Use `-n` or `--name`, if you do not provide a `pharext_package.php` script or a PECL package.xml v2 in the root of the extension source directory.
+Use `-n` or `--name`, if you do not provide a [`pharext_package.php` script](https://github.com/m6w6/pharext/wiki/Packager-hook) or a PECL package.xml v2 in the root of the extension source directory.
 
 An argument fot this option is **required**.
 
-*If* you use a `pharext_package.php` hook or a PECL package.xml, though, you can use this switch to override the package name.
+*If* you use a [`pharext_package.php` hook](https://github.com/m6w6/pharext/wiki/Packager-hook) or a PECL package.xml, though, you can use this switch to override the package name.
 
 #### Release version
 
-Use `-r` or `--release`, if you do not provide a `pharext_package.php` script or a PECL package.xml v2 in the root of the extension source directory.
+Use `-r` or `--release`, if you do not provide a [`pharext_package.php` script](https://github.com/m6w6/pharext/wiki/Packager-hook) or a PECL package.xml v2 in the root of the extension source directory.
 
 An argument fot this option is **required**.
 
-*If* you use a `pharext_package.php` hook or a PECL package.xml, though, you can use this switch to override the package release version.
+*If* you use a [`pharext_package.php` hook](https://github.com/m6w6/pharext/wiki/Packager-hook) or a PECL package.xml, though, you can use this switch to override the package release version.
 
 #### Source location
 
@@ -83,7 +83,7 @@ Use `-s` or `--source`, to specify the root directory of the extension's sources
 
 An argument to this option is **required**.
 
-The directory should either be part of a git tree (also, specify `--git`) or should have a PECL package.xml (v2 or later; also, specify `--pecl`) or should have a `pharext_package.php` hook script.
+The directory should either be part of a git tree (also, specify `--git`) or should have a PECL package.xml (v2 or later; also, specify `--pecl`) or should have a [`pharext_package.php` hook](https://github.com/m6w6/pharext/wiki/Packager-hook) script.
 
 #### Git repositories
 
@@ -112,6 +112,8 @@ Use `-Z` or `--bzip`, to additional create a PHAR compressed by bzip2.
 Use `-S` or `--sign`, if you want to sign the resulting PHAR with a private key. The argument should point to your private key in PEM format. The OpenSSL extension is required to perform this action.
 
 An argument to this option is **required**.
+
+Note that you'll have to distribute the public key with your package for users to be able to run the installer.
 
 #### Dump pharext signature
 
