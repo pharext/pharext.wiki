@@ -10,6 +10,6 @@ If you downloaded a *.ext.phar, just run it with PHP:
 
 If the package was signed with a private key, be sure to also have the public key available right besides the extension package (`my_extension-1.2.0.ext.phar.pubkey` in this case).
 
-See [Usage of *.ext.phar packages](Usage of *.ext.phar packages)
+See "[Usage of *.ext.phar packages](Usage of *.ext.phar packages)" for more information.
 
 ### Usage for extension maintainers
