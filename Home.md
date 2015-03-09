@@ -18,7 +18,7 @@ See "[Usage of *.ext.phar packages](Usage of *.ext.phar packages)" for more info
 
 Yields:
 
-	pharext v@PHAREXT_VERSION@ (c) Michael Wallner <mike@php.net>
+	pharext v2.0.0 (c) Michael Wallner <mike@php.net>
 
 	Usage:
 
