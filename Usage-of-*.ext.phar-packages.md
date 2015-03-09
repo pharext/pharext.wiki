@@ -1,8 +1,8 @@
-# Usage
+## Usage
 
 Usage of pharext packages extension PHARs.
 
-## Display the help message
+### Display the help message
 
     $ ./raphf-1.0.5.ext.phar --help
 
