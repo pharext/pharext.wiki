@@ -1,5 +1,3 @@
-## Public key
-
 If you use an official signed release version, you need the pharext public key as `pharext.pubkey` in the same directory where the `pharext` binary is located. This is true by default for git clones and composer installs.
 
 This is the official public key:
