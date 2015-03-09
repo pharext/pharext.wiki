@@ -1,6 +1,6 @@
 ## Usage
 
-Usage of pharext packages extension PHARs.
+Usage of pharext packaged extension PHARs.
 
 ### Display the help message
 
