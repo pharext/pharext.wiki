@@ -12,4 +12,4 @@ If the package was signed with a private key, be sure to also have the public ke
 
 See "[Usage of *.ext.phar packages](Usage of *.ext.phar packages)" for more information.
 
-### Usage for extension maintainers
+### [Usage for extension maintainers](https://github.com/m6w6/pharext/wiki/Usage-of-the-pharext-packager)
