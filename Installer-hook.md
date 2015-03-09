@@ -44,5 +44,5 @@ The primary callback is meant to add your own command line arguments to the CliA
 		};
 	};
 
-#### PECL source dirs
+### PECL source dirs
 For `--pecl` source dirs a `pharext_install.php` script is automatically generated from the `package.xml` which determines the extension's name and release version, adds defined configure options and automatically generates a file list.
