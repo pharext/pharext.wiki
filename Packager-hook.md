@@ -6,10 +6,7 @@ So, the callback should return another callable. The primary callback is meant t
 
 The secondary callback is meant to create the file iterator of the source dir, but if you're in a git clone, you might easily just return a new `pharext\SourceDir\Git` and be done.
 
-##### Example for pecl_http
-
-pharext_package.php
-
+### Example for pecl_http
 	<?php
 
 	namespace pharext;
@@ -17,7 +14,7 @@ pharext_package.php
 	return function(Packager $packager, $path) {
 		$args = $packager->getArgs();
 		$args->name = "pecl_http";
-		$args->release = current(preg_filter("/^.*PHP_PECL_HTTP_VERSION\s+\"(.*)\".*$/s", "\$1", file("../http.git/php_http.h")));
+		$args->release = current(preg_filter("/^.*PHP_PECL_HTTP_VERSION\s+\"(.*)\".*$/s", "\$1", file("php_http.h")));
 		return function (Packager $packager, $path) {
 			return new SourceDir\Git($packager, $path);
 		};
