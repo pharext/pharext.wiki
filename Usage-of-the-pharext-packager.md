@@ -14,7 +14,7 @@ Usage of the pharext packager to create extension PHARs.
 #### Source clone
 
 	$ git clone github.com:m6w6/pharext
-	$ git checkout v2.0.0
+	$ git checkout v2.0.1
 
 ##### Invocation
 
