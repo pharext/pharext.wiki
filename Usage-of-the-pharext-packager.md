@@ -117,7 +117,7 @@ Note that you'll have to distribute the public key with your package for users t
 
 #### Dump pharext signature
 
-Use `--dump-signature`, to display the PHAR signature of `pharext`.
+Use `--signature`, to display the PHAR signature of `pharext`.
 
 If this is a development build, you'll get a SHA-1 checksum:
 
