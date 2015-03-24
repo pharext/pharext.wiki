@@ -17,7 +17,7 @@ You now should have a private key in PEM format stored in the file `pecl_http.ke
 
 #### Build the signed PHAR
 
-Specify `-s` or `--sign` and the private key to use to sign the PHAR:
+Specify `-S` or `--sign` and the private key to use to sign the PHAR:
 
     █ http.git<git=master...origin/master>$ ./vendor/bin/pharext -vps . --sign pecl_http.key
 
