@@ -10,7 +10,7 @@ Have the dependencies listed in your PECL package.xml and just create the extens
 
 Output:
 
-	Using version ~2.0 for m6w6/pharext
+	Using version ~3.0 for m6w6/pharext
 	./composer.json has been created
 	Loading composer repositories with package information
 	Updating dependencies (including require-dev)

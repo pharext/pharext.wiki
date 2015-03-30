@@ -1,27 +1,89 @@
-If neither `--pecl` nor `--git` are explicitely given, `pharext` looks for a `pharext_install.php` in `--source`. 
+If neither `--pecl` nor `--git` are explicitely given, `pharext` looks for a 
+`pharext_package.php` in `--source`. 
 
-This script will be exectuted by the Packager. It must return a callable with the following signature:
+This script will be exectuted by the Packager. It must return an
+instance of `pharext\SourceDir`, which provides every information the packager
+needs to build the PHAR.
 
-	function(pharext\Packager $pkg, $path) : function(pharext\Packager $pkg, $path);
+Here's the interface declaration of `pharext\SourceDir`:
 
-So, the callback should return another callable. The primary callback is meant to set things like `--name` and `--release`, so you don't have to on the command line; build automation FTW.
-
-The secondary callback is meant to create the file iterator of the source dir, but if you're in a git clone, you might easily just return a new `pharext\SourceDir\Git` and be done.
-
-### Example for pecl_http
 	<?php
 
 	namespace pharext;
 
-	return function(Packager $packager, $path) {
-		$args = $packager->getArgs();
-		$args->name = "pecl_http";
-		$args->release = current(preg_filter("/^.*PHP_PECL_HTTP_VERSION\s+\"(.*)\".*$/s", "\$1", file("php_http.h")));
-		return function (Packager $packager, $path) {
-			return new SourceDir\Git($packager, $path);
-		};
-	};
+	/**
+	 * Source directory interface, which should yield file names to package on traversal
+	 */
+	interface SourceDir extends \Traversable
+	{
+		/**
+		 * Retrieve the base directory
+		 * @return string
+		 */
+		public function getBaseDir();
 
-## Installer hook
+		/**
+		 * Retrieve gathered package info
+		 * @return array|Traversable
+		 */
+		public function getPackageInfo();
 
-Please see the "[Installer hook](https://github.com/m6w6/pharext/wiki/Packager-hook)" document to learn how to add your own command line arguments to the extension PHAR.
+		/**
+		 * Provide installer command line args
+		 * @return array|Traversable
+		 */
+		public function getArgs();
+
+		/**
+		 * Process installer command line args
+		 * @param \pharext\Cli\Args $args
+		 */
+		public function setArgs(Cli\Args $args);
+	}
+
+
+	function(pharext\Packager $pkg, $path) : function(pharext\Packager $pkg, $path);
+
+
+### Example for pecl_http
+
+	<?php
+
+	namespace pharext;
+
+	class PeclHttp extends SourceDir\Git
+	{
+		private $args = [
+			[null, "with-http-zlib-dir", "Where to find zlib",
+				Cli\Args::OPTARG],
+			[null, "with-http-libcurl-dir", "Where to find libcurl",
+				Cli\Args::OPTARG],
+			[null, "with-http-libevent-dir", "Where to find libevent",
+				Cli\Args::OPTARG],
+			[null, "with-http-libidn-dir", "Where to find libidn",
+				Cli\Args::OPTARG],
+		];
+
+		public function getPackageInfo() {
+			return [
+				"name" => "pecl_http",
+				"release" => current(preg_filter("/^.*PHP_PECL_HTTP_VERSION\s+\"(.*)\".*$/s", "\$1", file(__DIR__."/php_http.h"))),
+				"zend" => false,
+			];
+		}
+
+		public function getArgs() {
+			return $this->args;
+		}
+
+		public function setArgs(Cli\Args $args) {
+			foreach ($this->args as $arg) {
+				$name = $arg[1];
+				if (isset($args[$name])) {
+					$args->configure = "--{$name}={$args[$name]}";
+				}
+			}
+		}
+	}
+
+	return new PeclHttp(__DIR__);
