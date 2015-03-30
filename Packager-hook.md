@@ -42,8 +42,6 @@ Here's the interface declaration of `pharext\SourceDir`:
 	}
 
 
-	function(pharext\Packager $pkg, $path) : function(pharext\Packager $pkg, $path);
-
 
 ### Example for pecl_http
 
