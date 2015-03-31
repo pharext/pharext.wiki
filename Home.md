@@ -41,4 +41,4 @@ Yields:
 See also [here](https://github.com/m6w6/pharext/wiki/Usage-of-the-pharext-packager) and there:
  * [Public key](https://github.com/m6w6/pharext/wiki/Public-key)
  * [Packager hook](https://github.com/m6w6/pharext/wiki/Packager-hook)
- * [Installer hook](https://github.com/m6w6/pharext/wiki/Installer-hook)
+
