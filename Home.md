@@ -38,8 +38,8 @@ Yields:
 		-S|--sign <arg>          Sign the PHAR with a private key
 		--signature              Dump signature
 
-See also [here](https://github.com/m6w6/pharext/wiki/Usage-of-the-pharext-packager) and there:
+See also [here](Usage of the pharext packager) and there:
 
- * [Public key](https://github.com/m6w6/pharext/wiki/Public-key)
- * [Packager hook](https://github.com/m6w6/pharext/wiki/Packager-hook)
+ * [Public key](Public key)
+ * [Packager hook](Packager hook)
 
