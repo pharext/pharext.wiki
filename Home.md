@@ -12,7 +12,7 @@ If the package was signed with a private key, be sure to also have the public ke
 
 See "[Usage of *.ext.phar packages](Usage of *.ext.phar packages)" for more information.
 
-### [Usage for extension maintainers](https://github.com/m6w6/pharext/wiki/Usage-of-the-pharext-packager)
+### [Usage for extension maintainers](Usage of the pharext packager)
 
     $ ./bin/pharext --help
 
@@ -39,6 +39,7 @@ Yields:
 		--signature              Dump signature
 
 See also [here](https://github.com/m6w6/pharext/wiki/Usage-of-the-pharext-packager) and there:
+
  * [Public key](https://github.com/m6w6/pharext/wiki/Public-key)
  * [Packager hook](https://github.com/m6w6/pharext/wiki/Packager-hook)
 
