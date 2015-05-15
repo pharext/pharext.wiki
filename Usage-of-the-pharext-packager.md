@@ -27,7 +27,7 @@ The `bin/pharext` binary should be up-to-date, but if you want to rebuild, issue
 	$ make
 
 Note, that this will create an unsigned binary, with the version string reset 
-to `@PHAREXT_VERSION@`.
+to `@dev-master`.
 
 ### Display the help message
 
@@ -35,7 +35,7 @@ to `@PHAREXT_VERSION@`.
 
 Yields:
 
-	pharext v@PHAREXT_VERSION@ (c) Michael Wallner <mike@php.net>
+	pharext v@dev-master (c) Michael Wallner <mike@php.net>
 
 	Usage:
 

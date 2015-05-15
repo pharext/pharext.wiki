@@ -8,7 +8,7 @@ Usage of pharext packaged extension PHARs.
 
 Yields:
 
-    pharext v@PHAREXT_VERSION@ (c) Michael Wallner <mike@php.net>
+    pharext v@dev-master (c) Michael Wallner <mike@php.net>
     
     Usage:
     
