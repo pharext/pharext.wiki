@@ -29,6 +29,12 @@ Here's the interface declaration of `pharext\SourceDir`:
 		public function getPackageInfo();
 
 		/**
+		 * Retrieve the full text license
+		 * @return string
+		 */
+		public function getLicense();
+
+		/**
 		 * Provide installer command line args
 		 * @return array|Traversable
 		 */
@@ -65,9 +71,13 @@ Here's the interface declaration of `pharext\SourceDir`:
 		public function getPackageInfo() {
 			return [
 				"name" => "pecl_http",
-				"release" => current(preg_filter("/^.*PHP_PECL_HTTP_VERSION\s+\"(.*)\".*$/s", "\$1", file(__DIR__."/php_http.h"))),
+				"release" => current(preg_filter("/^.*PHP_PECL_HTTP_VERSION\s+\"(.*)\".*$/s", "\$1", file($this->path."/php_http.h"))),
 				"zend" => false,
 			];
+		}
+
+		public function getLicense() {
+			return file_get_contents($this->path . "/LICENSE");
 		}
 
 		public function getArgs() {

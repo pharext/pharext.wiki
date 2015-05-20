@@ -8,26 +8,26 @@ Usage of pharext packaged extension PHARs.
 
 Yields:
 
-    pharext v@dev-master (c) Michael Wallner <mike@php.net>
-    
-    Usage:
-    
-	$ ./raphf-1.0.5.ext.phar [-hvqs] [-p|-n|-c|-i <arg>]
+	pharext v@dev-master (c) Michael Wallner <mike@php.net>
 
-	  -h|--help                      Display help
-	  -v|--verbose                   More output
-	  -q|--quiet                     Less output
-	  -p|--prefix <arg>              PHP installation prefix if phpize is not in $PATH, e.g. /opt/php7
-	  -n|--common-name <arg>         PHP common program name, e.g. php5 or zts-php [php]
-	  -c|--configure <arg>           Additional extension configure flags, e.g. -c --with-flag
-	  -s|--sudo [<arg>]              Installation might need increased privileges [sudo -S %s]
-	  -i|--ini <arg>                 Activate in this php.ini instead of loaded default php.ini
-	  --signature                    Show package signature
-	  --license                      Show package license
-	  --name                         Show package name
-	  --date                         Show package release date
-	  --release                      Show package release version
-	  --version                      Show pharext version
+	Usage:
+
+	  $ ./raphf-1.0.5.ext.phar [-hvqs] [-p|-n|-c|-i <arg>]
+
+		-h|--help                      Display help
+		-v|--verbose                   More output
+		-q|--quiet                     Less output
+		-p|--prefix <arg>              PHP installation prefix if phpize is not in $PATH, e.g. /opt/php7
+		-n|--common-name <arg>         PHP common program name, e.g. php5 or zts-php [php]
+		-c|--configure <arg>           Additional extension configure flags, e.g. -c --with-flag
+		-s|--sudo [<arg>]              Installation might need increased privileges [sudo -S %s]
+		-i|--ini <arg>                 Activate in this php.ini instead of loaded default php.ini
+		--signature                    Show package signature
+		--license                      Show package license
+		--name                         Show package name
+		--date                         Show package release date
+		--release                      Show package release version
+		--version                      Show pharext version
 
 ### Switches explained
 

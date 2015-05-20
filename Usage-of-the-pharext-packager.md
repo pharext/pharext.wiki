@@ -39,7 +39,7 @@ Yields:
 
 	Usage:
 
-	$ ./bin/pharext [-hvqgpzZE] -n <arg> -r <arg> -s <arg> [-d|-S <arg>]
+	$ ./bin/pharext [-hvqgpzZE] -n <arg> -r <arg> -s <arg> [-b|-d|-S <arg>]
 
 	   -h|--help                Display this help
 	   -v|--verbose             More output
@@ -48,6 +48,7 @@ Yields:
 	   -r|--release <arg>       Extension release version (REQUIRED)
 	   -s|--source <arg>        Extension source directory (REQUIRED)
 	   -g|--git                 Use `git ls-tree` to determine file list
+	   -b|--branch <arg>        Checkout this tag/branch
 	   -p|--pecl                Use PECL package.xml to determine file list, name and release
 	   -d|--dest <arg>          Destination directory [.]
 	   -z|--gzip                Create additional PHAR compressed with gzip
