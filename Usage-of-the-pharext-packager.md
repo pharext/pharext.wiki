@@ -101,7 +101,7 @@ that should be packaged are determined by running `git ls-tree -r HEAD`.
 
 #### PECL packages
 
-Use `p` or `--pecl`, if a package.xml (v2 or later) is located in the root of 
+Use `-p` or `--pecl`, if a package.xml (v2 or later) is located in the root of 
 the source directory. The package.xml will provide the extension's name, the 
 extension's release version, any additional configure switches and the files 
 needed to package up the PHAR.
