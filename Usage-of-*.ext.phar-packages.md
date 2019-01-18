@@ -52,12 +52,12 @@ Use `-c` or `--configure` *multiple times*, if the extension defines custom conf
 An argument to this option is **required**.
 
 #### Privileges
-Use `-s` or `--sudo` with an *optional* argument, if you're not operating as superuser and the final installation step needs escalated privileges. This option accepts an optional argument, which defines the command template to temporarily raise privileges; the default is `sudo -S '%s'` where '%s' will be replaced with the command to run.
+Use `-s` or `--sudo` with an *optional* argument, if you're not operating as superuser and the final installation step needs elevated privileges. This option accepts an optional argument, which defines the command template to temporarily raise privileges; the default is `sudo -S '%s'` where '%s' will be replaced with the command to run.
 
 If the program needs a password of any form, please make sure that it asks for it with the occurrence of "Password" (case-insensitive); the password prompt will be forwarded and echoing on the terminal will be temporarily disabled, so you can securely input your passphrase.
 
 #### INI
-Use `-i` or `--ini`, if you want to specify a certain `php.ini` where extension activation should be performed. Be aware, that this step may also need escalated privileges.
+Use `-i` or `--ini`, if you want to specify a certain `php.ini` where extension activation should be performed. Be aware, that this step may also need elevated privileges.
 
 An argument to this option is **required**.
 
