@@ -117,7 +117,7 @@ An argument to this option is **required**.
 
 Use `-z` or `--gzip`, to additionally create a gzipped PHAR.
 
-Use `-Z` or `--bzip`, to additional create a PHAR compressed by bzip2.
+Use `-Z` or `--bzip`, to additionally create a PHAR compressed by bzip2.
 
 #### Signing with a private key
 
