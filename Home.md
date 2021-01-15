@@ -10,9 +10,9 @@ If you downloaded a *.ext.phar, just run it with PHP:
 
 If the package was signed with a private key, be sure to also have the public key available right besides the extension package (`my_extension-1.2.0.ext.phar.pubkey` in this case).
 
-See "[Usage of *.ext.phar packages](Usage of *.ext.phar packages)" for more information.
+See "[Usage of *.ext.phar packages](Usage-of-*.ext.phar-packages)" for more information.
 
-### [Usage for extension maintainers](Usage of the pharext packager)
+### [Usage for extension maintainers](Usage-of-the-pharext-packager)
 
     $ ./bin/pharext --help
 
@@ -42,7 +42,7 @@ Yields:
 		--license                Show pharext license
 		--version                Show pharext version
 
-See also [here](Usage of the pharext packager) and there:
+See also [here](Usage-of-the-pharext-packager) and there:
 
  * [Public key](Public key)
  * [Packager hook](Packager hook)
