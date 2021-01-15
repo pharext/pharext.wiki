@@ -71,14 +71,14 @@ error occurs.
 
 #### Extension name
 
-Use `-n` or `--name`, if you do not provide a [`pharext_package.php` script](Packager hook) 
+Use `-n` or `--name`, if you do not provide a [`pharext_package.php` script](Packager-hook) 
 or a PECL package.xml v2 in the root of the extension source directory.
 
 An argument fot this option is **required**.
 
 #### Release version
 
-Use `-r` or `--release`, if you do not provide a [`pharext_package.php` script](Packager hook) 
+Use `-r` or `--release`, if you do not provide a [`pharext_package.php` script](Packager-hook) 
 or a PECL package.xml v2 in the root of the extension source directory.
 
 An argument fot this option is **required**.
@@ -92,7 +92,7 @@ An argument to this option is **required**.
 
 The directory should either be part of a git tree (also, specify `--git`) or 
 should have a PECL package.xml (v2 or later; also, specify `--pecl`) or should 
-have a [`pharext_package.php` hook](Packager hook) script.
+have a [`pharext_package.php` hook](Packager-hook) script.
 
 #### Git repositories
 
