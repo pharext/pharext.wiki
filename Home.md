@@ -44,6 +44,6 @@ Yields:
 
 See also [here](Usage-of-the-pharext-packager) and there:
 
- * [Public key](Public key)
- * [Packager hook](Packager hook)
+ * [Public key](Public-key)
+ * [Packager hook](Packager-hook)
 
